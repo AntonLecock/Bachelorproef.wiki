@@ -1,2 +1,2 @@
-http://thuisindestad.be
+http://thuisindestad.be  
 http://geopunt.be
