@@ -1,3 +1,1 @@
 Welcome to the Bachelorproef wiki!
-
-### Dit project heeft als doel de impact van de vroegere spoorwegenaanleg binnen de huidige context van verstedelijking te onderzoeken, en open source nieuwe oplossingen vergelijken. Dit onderwerp is al meerdere malen onderzocht, maar te vaak binnen het formele circuit. De vraag naar open ruimte in verstedelijkt Vlaanderen wordt steeds prangender, en dient dan ook publiekelijk onderzocht te worden.
