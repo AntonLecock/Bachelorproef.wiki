@@ -7,6 +7,7 @@
   * [Belgisch spoorwegennet anno 1933 (Afb)](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#belgisch-spoorwegennet-1933)
   * [Visualisatie Belgische spoorwegen](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#visualisatie-aanleg-belgische-spoorwegen)
   * [Paul Kevers (Spoorwegdata)](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#paul-kevers)
+  * [Eindeloze Omwentelingen (Blog)](http://edflex.blogspot.be/)
 
 ***
   
@@ -52,5 +53,11 @@ In verband met zijn hobby — treinen, spoorwegen en openbaar vervoer:
 * Een fotoreportage over NMBS-stoomloc 1002 in Sint-Niklaas op 6 juli 1997
 * Het IC-IR-plan mei 1998 van de NMBS  
 http://users.telenet.be/pk/
+
+***
+
+#### Eindeloze Omwentelingen — Luc Vanheerentals
+Puffende en kuchende fietser pendelend tussen Leuven en Wijgmaal. Zijn longen filteren wolken uitlaatgassen terwijl hij droomt van fietsverkeer zonder conflicten en zonder onnodige hindernissen. Van leefbare woonstraten met plaats voor spel en ontspanning voor jong en oud. En van eindeloos propere luchten.
+http://edflex.blogspot.be/
 
 ***
