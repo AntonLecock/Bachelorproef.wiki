@@ -1,6 +1,7 @@
 #Quotes van belang
 
-_Voor gebruik in presentaties, papers, etc. Altijd goed de bron vermelden!_
+_Voor gebruik in presentaties, papers, etc. Altijd goed de bron vermelden!_  
+Voor citaten, zie hier voor handige tool! http://www.citationmachine.net/apa
 
   
 ***
