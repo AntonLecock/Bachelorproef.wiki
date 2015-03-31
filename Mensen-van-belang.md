@@ -21,7 +21,7 @@ Email: maarten.vanacker@uantwerpen.be
 Tel.:  
 Web: http://www.maartenvanacker.com/ // https://www.uantwerpen.be/nl/personeel/maarten-vanacker/  
 
-* **An Rekkers — Vlaamse vereniging voor ruimte & planning — **  
+* **An Rekkers — Vlaamse vereniging voor ruimte & planning**  
 Email: secretariaat@vrp.be  
 Tel.: 03 201 59 02  
 Web: http://www.vrp.be/  
