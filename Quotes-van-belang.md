@@ -2,25 +2,25 @@
 
 _Voor gebruik in presentaties, papers, etc. Altijd goed de bron vermelden!_
 
-
+  
 ***
-
+  
 
 Drie belangrijke randvoorwaarden tekenen de stadsprojecten in Vlaanderen. Er is het "vernevelde', gelaagde en gefragmenteerde stadslandschap met zijn kleine korrel, zijn verbrokkelde eigendomsstructuur en zijn kleinschalige bouw- en vastgoedsector. Er is een historische beleidscontext die tekende voor een ruraal urbaan cuntinuüm en pas sinds een vijftiental jaar oog kreeg voor de verwaarloosde stad. En er is een verticaal enuitgesproken sectoraal uitgebouwd bestuur. Deze condities maken van de Vlaamse stadsvernieuwing een traag maar ingrijpend proces.  
   
 Vervloesem, E. & De Muelder, B & Loeckx, A. (2012). _Stadsvernieuwingsprojecten in Vlaanderen — (2002-2011). Een eigenzinnige praktijk in Europees perspectief._ Brussel: ASP nv (Academic and Scientific Publishers nv).  
 
-
+  
 ***
-
+  
 
 Binnen Europa is België het land en Vlaanderen het gewest bij uitstek waar _sprawl_ – of de wildgroei van allerhande vormen van verstedelijking over het platteland – welig kon tieren.  
   
 Vervloesem, E. & De Muelder, B & Loeckx, A. (2012). _Stadsvernieuwingsprojecten in Vlaanderen — (2002-2011). Een eigenzinnige praktijk in Europees perspectief._ Brussel: ASP nv (Academic and Scientific Publishers nv).  
 
-
+  
 ***
-
+  
 
 De zogenaamde 'verkokering' van al deze overheden – het feit dat ze sectoraal georganiseerd zijn – vergemakkelijkt geenszins de totstandkoming van een gebiedsgericht, geïntegreerd project. Daarnaast zijn er de publieke, semipublieke en private vervoersmaatschappijen en infrastructuurbeheerders, de vaak versnipperde private eigenaars, de projectontwikkelaars en tot slot de bewoners en de bus-, tram- en treingebruikers. Al deze actoren moeten samen tot een vergelijk komen. Het gebeurt dat een partner pas nadien wordt geconsulteerd, met als resultaat dat de plannen die opgemaakt werden, moeten worden herzien of, erger nog, geschrapt. Op die manier gaat veel energie en kostbare tijd verloren. Vooral op het vlak van burgerparticipatie bestaan er, ondanks vele pogingen daartoe, nog veel te weinig geslaagde praktijken. In het beste geval worden de bewoners geconsulteerd met als doel 'een draagvlak te creëren', maar al te vaak gaat men voorbij aan de enorme lokale kennis die er te putten valt.  
   
@@ -32,5 +32,6 @@ Meer ruimtelijke kwaliteit kan immers ook leiden tot een groter rendement. Een k
   
 De Bruyn, J. en Van Acker M. (eds.) (2013). _Spoorboek. Een vernieuwing van stationsomgevingen in Vlaanderen en Nederland_. Mechelen: Public Space Publishers.   
 
-
+  
 ***
+  
