@@ -1,31 +1,30 @@
 #Mensen van belang
 
-***
 
-###Architecten, ontwerpers, planners, organisaties... (privésector)
+####Architecten, ontwerpers, planners, organisaties... (privésector)
 
 * #####Naam Achternaam  
 Email?
 
-* ####Naam Achternaam  
+* #####Naam Achternaam  
 Email?
 
 ***
 
-###Schepenen, overheden, ... (overheid)
+####Schepenen, overheden, ... (overheid)
 
-* ####Naam Achternaam  
+* #####Naam Achternaam  
 Email?
 
-* ####Naam Achternaam  
+* #####Naam Achternaam  
 Email?
 
 ***
 
-###Bloggers, opzienbare mensen, stadskenners, ... (bewoners)
+####Bloggers, opzienbare mensen, stadskenners, ... (bewoners)
 
-* ####Naam Achternaam  
+* #####Naam Achternaam  
 Email?
 
-* ####Naam Achternaam  
+* #####Naam Achternaam  
 Email?
