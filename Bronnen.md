@@ -4,12 +4,13 @@
 
 
 * [Boeken](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#boeken)  
+* [Nuttige Links](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#boeken)
 * [Stedelijke integratie van infrastructuurprojecten — Maarten Van Acker](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#stedelijke-integratie-van-infrastructuurprojectenmaarten-van-acker)
 * [Geschiedenis Belgische spoorwegen](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#geschiedenis-van-de-belgische-spoorwegen)
   * [Belgisch spoorwegennet anno 1933 (Afb)](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#belgisch-spoorwegennet-1933)
   * [Visualisatie Belgische spoorwegen](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#visualisatie-aanleg-belgische-spoorwegen)
   * [Paul Kevers (Spoorwegdata)](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#paul-kevers)
-  * [Eindeloze Omwentelingen (Blog)](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#eindeloze-omwentelingen)
+* [Eindeloze Omwentelingen (Blog)](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#eindeloze-omwentelingen)
 
 ***
 
