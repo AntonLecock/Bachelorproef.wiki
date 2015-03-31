@@ -20,6 +20,7 @@ _Public Space is een uitgeverij en productiehuis voor publicaties, tentoonstelli
 Email: maarten.vanacker@uantwerpen.be  
 Tel.:  
 Web: http://www.maartenvanacker.com/ // https://www.uantwerpen.be/nl/personeel/maarten-vanacker/  
+_Publicaties: Zaaien op Beton / Spoorboek / ..._  
 
 * **An Rekkers — Vlaamse vereniging voor ruimte & planning**  
 Email: secretariaat@vrp.be  
