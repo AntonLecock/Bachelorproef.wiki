@@ -4,7 +4,7 @@
 
 ###Architecten, ontwerpers, planners, organisaties... (privésector)
 
-* ####Naam Achternaam  
+* #####Naam Achternaam  
 Email?
 
 * ####Naam Achternaam  
