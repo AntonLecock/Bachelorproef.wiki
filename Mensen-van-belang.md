@@ -2,30 +2,30 @@
 
 ***
 
-##Architecten, ontwerpers, planners, organisaties... (privésector)
+###Architecten, ontwerpers, planners, organisaties... (privésector)
 
-* ###Naam Achternaam  
+* ####Naam Achternaam  
 Email?
 
-* ###Naam Achternaam  
-Email?
-
-***
-
-##Schepenen, overheden, ... (overheid)
-
-* ###Naam Achternaam  
-Email?
-
-* ###Naam Achternaam  
+* ####Naam Achternaam  
 Email?
 
 ***
 
-##Bloggers, opzienbare mensen, stadskenners, ... (bewoners)
+###Schepenen, overheden, ... (overheid)
 
-* ###Naam Achternaam  
+* ####Naam Achternaam  
 Email?
 
-* ###Naam Achternaam  
+* ####Naam Achternaam  
+Email?
+
+***
+
+###Bloggers, opzienbare mensen, stadskenners, ... (bewoners)
+
+* ####Naam Achternaam  
+Email?
+
+* ####Naam Achternaam  
 Email?
