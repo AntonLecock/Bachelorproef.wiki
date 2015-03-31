@@ -5,7 +5,7 @@
 
 * **Blauwdruk Stedenbouw**  
 Peggy Totté & Els Nulens  
-Email: info@blauwdrukstedenbouw.be
+Email: info@blauwdrukstedenbouw.be  
 Tel.: 03 344 93 20  
 Web: http://www.blauwdrukstedenbouw.be/  
 _"Afhankelijk van de opdracht, werken we verder graag samen met andere architectenbureaus, stedenbouwkundige ontwerpbureaus, landschapsarchitecten, mobiliteitsdeskundigen, communicatiedeskundigen, ingenieurs, … "_  
@@ -17,13 +17,13 @@ Web: http://www.publicspace.be/
 _Public Space is een uitgeverij en productiehuis voor publicaties, tentoonstellingen en interdisciplinair onderzoek over stad, landschap en maatschappij. Publicaties: Zaaien op Beton / Spoorboek / Stadsvernieuwing in Vlaanderen / ..._  
 
 * **Maarten Van Acker**  
-Email: maarten.vanacker@uantwerpen.be
+Email: maarten.vanacker@uantwerpen.be  
 Tel.:  
 Web: http://www.maartenvanacker.com/ // https://www.uantwerpen.be/nl/personeel/maarten-vanacker/  
 
-* **An Rekkers — Vlaamse vereniging voor ruimte & planning — **
+* **An Rekkers — Vlaamse vereniging voor ruimte & planning — **  
 Email: secretariaat@vrp.be  
-Tel.: 03 201 59 02
+Tel.: 03 201 59 02  
 Web: http://www.vrp.be/  
 _De leden zijn voornamelijk ruimtelijk planners en stedenbouwkundigen. [...] VRP wil een breed draagvlak creëren voor kwaliteit en duurzaamheid in het vakgebied van ruimtelijke ordening en stedenbouw. Die doelstelling wordt verwezenlijkt middels het organiseren van lezingen, debatten, colloquia, denktanks en het uitgeven van een eigen magazine: RUIMTE. Daarnaast fungeert VRP als ontmoetingsplaats, platform en aanspreekpunt voor stedenbouwkundigen en planologen._  
 
