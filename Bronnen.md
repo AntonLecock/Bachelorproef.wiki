@@ -7,7 +7,7 @@
   * [Belgisch spoorwegennet anno 1933 (Afb)](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#belgisch-spoorwegennet-1933)
   * [Visualisatie Belgische spoorwegen](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#visualisatie-aanleg-belgische-spoorwegen)
   * [Paul Kevers (Spoorwegdata)](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#paul-kevers)
-  * [Eindeloze Omwentelingen (Blog)](http://edflex.blogspot.be/)
+  * [Eindeloze Omwentelingen (Blog)](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#eindeloze-omwentelingen)
 
 ***
   
@@ -56,8 +56,8 @@ http://users.telenet.be/pk/
 
 ***
 
-#### Eindeloze Omwentelingen — Luc Vanheerentals
-Puffende en kuchende fietser pendelend tussen Leuven en Wijgmaal. Zijn longen filteren wolken uitlaatgassen terwijl hij droomt van fietsverkeer zonder conflicten en zonder onnodige hindernissen. Van leefbare woonstraten met plaats voor spel en ontspanning voor jong en oud. En van eindeloos propere luchten.
+#### Eindeloze Omwentelingen
+Luc Vanheerentals is een puffende en kuchende fietser pendelend tussen Leuven en Wijgmaal. Zijn longen filteren wolken uitlaatgassen terwijl hij droomt van fietsverkeer zonder conflicten en zonder onnodige hindernissen. Van leefbare woonstraten met plaats voor spel en ontspanning voor jong en oud. En van eindeloos propere luchten.  
 http://edflex.blogspot.be/
 
 ***
