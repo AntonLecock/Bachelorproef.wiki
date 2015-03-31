@@ -4,6 +4,7 @@
 ####Architecten, ontwerpers, planners, organisaties... (privésector)
 
 
+***
 
 ####Schepenen, overheden, ... (overheid)
 
