@@ -29,7 +29,7 @@ _De leden zijn voornamelijk ruimtelijk planners en stedenbouwkundigen. [...] VRP
 
 * **Peter Vanden Abeele — Maat-Ontwerpers**  
 Email: pva@maatontwerpers.be   
-Tel.: 0494 30 85 19 
+Tel.: 0494 30 85 19  
 Web: http://www.maatontwerpers.be/  
 
 * **Jan Duffhues**  
