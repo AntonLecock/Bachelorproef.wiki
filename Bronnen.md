@@ -10,6 +10,14 @@
   * [Eindeloze Omwentelingen (Blog)](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen#eindeloze-omwentelingen)
 
 ***
+
+
+### Boeken
+* **Spoorboek** — Vernieuwing van stationsomgevingen in Vlaanderen en Nederland
+Joeri De Bruyn & Maarten Van Acker (eds.)
+_Public Space Publishers, Mechelen 2013_
+
+***
   
   
 ### Extra Links  
