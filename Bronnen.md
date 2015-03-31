@@ -35,3 +35,5 @@ In verband met zijn hobby — treinen, spoorwegen en openbaar vervoer:
 * Een fotoreportage over NMBS-stoomloc 1002 in Sint-Niklaas op 6 juli 1997
 * Het IC-IR-plan mei 1998 van de NMBS  
 http://users.telenet.be/pk/
+
+***
