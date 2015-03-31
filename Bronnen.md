@@ -5,6 +5,10 @@ http://geopunt.be
 Published on May 14, 2014  
 http://www.slideshare.net/221816_222623/14-congres-inframaartenvanacker
 
+**Geschiedenis van de Belgische Spoorwegen**  
+(oké Wikipedia maar toch een vrij goede informatiebron)  
+http://nl.wikipedia.org/wiki/Geschiedenis_van_de_Belgische_spoorwegen
+
 **Belgisch Spoorwegennet 1933**  
 Spoorwegkaart van de Belgische spoorwegen in de zomer van 1933. Uit het Belgische spoorboek van de zomer 1933. Geen Noord-Zuid verbinding. Vele spoorlijnen zijn ondertussen opgeheven.  
 Tekenaar kaart, onbekend, in opdracht van de Belgische spoorwegen. Spoorboek uitgegeven door de Belgische spoorwegen. - Belgische spoorwegen, zomerdienstregeling van 1933, privé exemplaar. Meer dan 70 jaar geleden gepubliceerd.
