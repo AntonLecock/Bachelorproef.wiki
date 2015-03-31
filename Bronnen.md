@@ -9,3 +9,12 @@ http://www.slideshare.net/221816_222623/14-congres-inframaartenvanacker
 Spoorwegkaart van de Belgische spoorwegen in de zomer van 1933. Uit het Belgische spoorboek van de zomer 1933. Geen Noord-Zuid verbinding. Vele spoorlijnen zijn ondertussen opgeheven.  
 Tekenaar kaart, onbekend, in opdracht van de Belgische spoorwegen. Spoorboek uitgegeven door de Belgische spoorwegen. - Belgische spoorwegen, zomerdienstregeling van 1933, privé exemplaar. Meer dan 70 jaar geleden gepubliceerd.
 http://nl.wikipedia.org/wiki/Geschiedenis_van_de_Belgische_spoorwegen#/media/File:Belgische_spoorwegen_1933_versie_II.png
+
+**Paul Kevers**  
+In verband met zijn hobby — treinen, spoorwegen en openbaar vervoer:
+* Een lijst van alle Belgische spoorlijnen, vroeger en nu (in opbouw)
+* Een lijst van alle Belgische spoorwegstations met hun telegrafische afkorting, met uitleg en bronvermelding
+* Een omgekeerde lijst, alfabetisch geordend volgens de Telegrafische codes van de Belgische spoorwegstations
+* Een fotoreportage over NMBS-stoomloc 1002 in Sint-Niklaas op 6 juli 1997
+* Het IC-IR-plan mei 1998 van de NMBS
+http://users.telenet.be/pk/
