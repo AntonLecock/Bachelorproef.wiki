@@ -63,7 +63,7 @@ Tel.: 0497 29 80 89 // 016 35 06 48
 E-mail: luc.vanheerentals@telenet.be  
 _Schrijver op de blog "Eindeloze omwentelingen" en journalist bij Belga. Puffende en kuchende fietser pendelend tussen Leuven en Wijgmaal. Zijn longen filteren wolken uitlaatgassen terwijl hij droomt van fietsverkeer zonder conflicten en zonder onnodige hindernissen. Van leefbare woonstraten met plaats voor spel en ontspanning voor jong en oud. En van eindeloos propere luchten._ 
 
-* **Paul Kevers**
+* **Paul Kevers**  
 Email: paul.kevers@pandora.be  
 Web: http://users.telenet.be/pk/  
 _Paul weet nagenoeg alles over de Belgische spoorwegen!_
