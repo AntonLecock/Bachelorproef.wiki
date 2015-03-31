@@ -1,1 +1,2 @@
-Welcome to the Bachelorproef wiki!
+Welcome to the Bachelorproef wiki!  
+  
