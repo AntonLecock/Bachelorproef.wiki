@@ -3,6 +3,12 @@
 
 ####Architecten, ontwerpers, planners, organisaties... (privésector)
 
+* **BUUR (Bureau Urbanisme)**  
+Email: buur@buur.be   
+Tel.: 016 89 85 50  
+Web: http://buur.be  
+_ In Dutch, BUUR means ‘neighbour’. Thus it is also the appropriate expression of our commitment with regard to the city as a social network, the urbanized environment as a qualitative and future-oriented living environment._  
+
 * **Blauwdruk Stedenbouw**  
 Peggy Totté & Els Nulens  
 Email: info@blauwdrukstedenbouw.be  
