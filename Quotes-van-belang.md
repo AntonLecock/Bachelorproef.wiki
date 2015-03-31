@@ -29,8 +29,8 @@ Vervloesem, E. & De Muelder, B & Loeckx, A. (2012). _Stadsvernieuwingsprojecten 
 #### [...]  
   
 #### Meer ruimtelijke kwaliteit kan immers ook leiden tot een groter rendement. Een kwalitatieve publieke ruimte verhoogt de waarde van de grond, maakt kantoren tot aantrekkelijkere werkplaatsen en creëert een aangename ontmoetingsplek in de nieuwe woonomgevingen.  
-  
-De Bruyn, J. en Van Acker M. (eds.) (2013). _Spoorboek. Een vernieuwing van stationsomgevingen in Vlaanderen en Nederland_. Mechelen: Public Space Publishers.   
+     
+Bruyn, J., & Van Acker, M. (Eds.). (2013). _Spoorboek: Vernieuwing van stationsomgevingen in Vlaanderen en Nederland : Aarschot, Bergen op Zoom, Diest, Hasselt, Heerlen, Herentals, Roosendaal, Sint-Truiden, Tienen, Tongeren, Turnhout_. Mechelen: Public Space.
 
   
 ***
