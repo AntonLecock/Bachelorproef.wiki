@@ -14,6 +14,10 @@ Spoorwegkaart van de Belgische spoorwegen in de zomer van 1933. Uit het Belgisch
 Tekenaar kaart, onbekend, in opdracht van de Belgische spoorwegen. Spoorboek uitgegeven door de Belgische spoorwegen. - Belgische spoorwegen, zomerdienstregeling van 1933, privé exemplaar. Meer dan 70 jaar geleden gepubliceerd.
 http://nl.wikipedia.org/wiki/Geschiedenis_van_de_Belgische_spoorwegen#/media/File:Belgische_spoorwegen_1933_versie_II.png
 
+**Visualisatie aanleg Belgische Spoorwegen**  
+Simpele maar informatieve animatie op basis van data van Paul Kevers (zie hieronder)  
+http://www.dotinternet.be/visualisatie-spoorlijnen-belgie-1830-1855/
+
 **Paul Kevers**  
 In verband met zijn hobby — treinen, spoorwegen en openbaar vervoer:
 * Een lijst van alle Belgische spoorlijnen, vroeger en nu (in opbouw)
