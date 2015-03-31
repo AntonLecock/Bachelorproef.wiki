@@ -27,6 +27,18 @@ Tel.: 03 201 59 02
 Web: http://www.vrp.be/  
 _De leden zijn voornamelijk ruimtelijk planners en stedenbouwkundigen. [...] VRP wil een breed draagvlak creëren voor kwaliteit en duurzaamheid in het vakgebied van ruimtelijke ordening en stedenbouw. Die doelstelling wordt verwezenlijkt middels het organiseren van lezingen, debatten, colloquia, denktanks en het uitgeven van een eigen magazine: RUIMTE. Daarnaast fungeert VRP als ontmoetingsplaats, platform en aanspreekpunt voor stedenbouwkundigen en planologen._  
 
+* **Peter Vanden Abeele — Maat-Ontwerpers**  
+Email: pva@maatontwerpers.be   
+Tel.: 0494 30 85 19 
+Web: http://www.maatontwerpers.be/  
+
+* **Jan Duffhues**  
+Email: jan.duffhues@movares.nl // j.duffhues@uva.nl  
+Tel.:  
+Web: https://movares.nl/  
+_Planoloog en werkzaam bij Movares. Hij is betrokken bij diverse stationsprojecten en studies naar Transit Oriented Development in Nederland.  
+http://www.cvs-congres.nl/cvspdfdocs/cvs11_055.pdf_  
+
 ***
 
 ####Schepenen, overheden, ... (overheid)
