@@ -14,7 +14,18 @@ _"Afhankelijk van de opdracht, werken we verder graag samen met andere architect
 Email: joeridebruyn@publicspace.be  
 Tel.: 0486 24 14 02  
 Web: http://www.publicspace.be/  
-_Public Space is een uitgeverij en productiehuis voor publicaties, tentoonstellingen en interdisciplinair onderzoek over stad, landschap en maatschappij._
+_Public Space is een uitgeverij en productiehuis voor publicaties, tentoonstellingen en interdisciplinair onderzoek over stad, landschap en maatschappij. Publicaties: Zaaien op Beton / Spoorboek / Stadsvernieuwing in Vlaanderen / ..._  
+
+* **Maarten Van Acker**  
+Email: maarten.vanacker@uantwerpen.be
+Tel.:  
+Web: http://www.maartenvanacker.com/ // https://www.uantwerpen.be/nl/personeel/maarten-vanacker/  
+
+* **An Rekkers — Vlaamse vereniging voor ruimte & planning — **
+Email: secretariaat@vrp.be  
+Tel.: 03 201 59 02
+Web: http://www.vrp.be/  
+_De leden zijn voornamelijk ruimtelijk planners en stedenbouwkundigen. [...] VRP wil een breed draagvlak creëren voor kwaliteit en duurzaamheid in het vakgebied van ruimtelijke ordening en stedenbouw. Die doelstelling wordt verwezenlijkt middels het organiseren van lezingen, debatten, colloquia, denktanks en het uitgeven van een eigen magazine: RUIMTE. Daarnaast fungeert VRP als ontmoetingsplaats, platform en aanspreekpunt voor stedenbouwkundigen en planologen._  
 
 ***
 
@@ -23,7 +34,8 @@ _Public Space is een uitgeverij en productiehuis voor publicaties, tentoonstelli
 * **Carl Devlies**  
 Schepen van Ruimtelijke Ordening Leuven  
 Tel.: 016 27 22 14  
-E-mail: carl.devlies@leuven.be
+E-mail: carl.devlies@leuven.be  
+Web: http://carldevlies.be  
 
 * **Patrick Janssens**  
 Expert stadsvernieuwing en gewezen burgemeester Antwerpen  
