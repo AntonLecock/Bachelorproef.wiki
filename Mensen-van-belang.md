@@ -59,9 +59,9 @@ Web: http://carldevlies.be
 * **Patrick Janssens**  
 Expert stadsvernieuwing en gewezen burgemeester Antwerpen  
 
-* **Dienst Communicatie Stadsvernieuwing Leuven**
-Professor Van Overstraetenplein 1 3000 Leuven
-infohuis@leuven.be, 016 272 272
+* **Dienst Communicatie Stadsvernieuwing Leuven**  
+Professor Van Overstraetenplein 1 3000 Leuven  
+infohuis@leuven.be, 016 272 272  
 www.leuven.be/vaartkom
 
 
