@@ -69,6 +69,11 @@ www.leuven.be/vaartkom
 
 ####Bloggers, opzienbare mensen, stadskenners, ... (bewoners)
 
+* **Buurtcommité's Kessel-Lo**  
+http://www.buurtcomiteskessello.be/  
+E-mail: info@buurtcomiteskessello.be  
+_Het Overleg Buurtcomités Kessel-Lo (OBK) is een platform van bewonersgroepen en individuen die de mobiliteit en de bewonersinspraak willen verbeteren in deze deelgemeente van Leuven._  
+
 * **Luc Vanheerentals**  
 http://edflex.blogspot.be/  
 Tel.: 0497 29 80 89 // 016 35 06 48  
