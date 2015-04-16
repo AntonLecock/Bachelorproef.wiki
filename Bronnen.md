@@ -20,6 +20,14 @@
 Joeri De Bruyn & Maarten Van Acker (eds.)
 _Public Space Publishers, Mechelen 2013_
 
+* **Planning and power: towards an emancipatory planning approach?**  
+Louis Albrecht  
+_Environment and Planning C: Government and Policy, 21, 905-924._  
+http://www.envplan.com/abstract.cgi?id=c29m  
+
+**ABSTRACT** Planning is challenged to interrelate four different concepts of rationality: value, instrumental, communicative, and strategic. Working out an emancipatory planning approach needs to focus on conflict and power relations and needs communicative, people-centred, practices. Therefore, the author confronts dimensions in the broader planning process with systems of power. Besides planning literature, the author's experience in practice is used. In this way directions are provided for incorporating an explicit power strategy in planning and for the form it may take. 
+
+
 ***
   
   
