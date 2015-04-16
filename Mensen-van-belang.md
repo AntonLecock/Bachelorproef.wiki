@@ -3,12 +3,12 @@
 
 ####Academici, universiteiten, profs, doctors, ... (kennis)
 
-* **Prof. Dr. Louis Albrechts** 
+* **Prof. Dr. Louis Albrechts**  
 Email: louis.albrechts@asro.kuleuven.be  
 Tel: 07 524 21 17  
 Web: http://www.kuleuven.be/wieiswie/nl/person/00002913    
 
-* **Dr. Tom Coppens**
+* **Dr. Tom Coppens**  
 Email: tom.coppens@uantwerpen.be  
 Web: https://www.uantwerpen.be/nl/personeel/tom-coppens/  
 
