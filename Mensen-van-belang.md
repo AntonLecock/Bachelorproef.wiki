@@ -18,7 +18,7 @@ Tel.: 0486 24 14 02
 Web: http://www.publicspace.be/  
 _Public Space is een uitgeverij en productiehuis voor publicaties, tentoonstellingen en interdisciplinair onderzoek over stad, landschap en maatschappij. Publicaties: Zaaien op Beton / Spoorboek / Stadsvernieuwing in Vlaanderen / ..._  
 
-* **Maarten Van Acker**  
+* **Dr. Maarten Van Acker**  
 Email: maarten.vanacker@uantwerpen.be  
 Tel.:  
 Web: http://www.maartenvanacker.com/ // https://www.uantwerpen.be/nl/personeel/maarten-vanacker/  
