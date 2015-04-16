@@ -8,9 +8,21 @@ Email: louis.albrechts@asro.kuleuven.be
 Tel: 07 524 21 17  
 Web: http://www.kuleuven.be/wieiswie/nl/person/00002913    
 
-* **Dr. Tom Coppens
+* **Dr. Tom Coppens**
 Email: tom.coppens@uantwerpen.be  
 Web: https://www.uantwerpen.be/nl/personeel/tom-coppens/  
+
+* **Joeri De Bruyn — Public Space**  
+Email: joeridebruyn@publicspace.be  
+Tel.: 0486 24 14 02  
+Web: http://www.publicspace.be/  
+_Public Space is een uitgeverij en productiehuis voor publicaties, tentoonstellingen en interdisciplinair onderzoek over stad, landschap en maatschappij. Publicaties: Zaaien op Beton / Spoorboek / Stadsvernieuwing in Vlaanderen / ..._  
+
+* **Maarten Van Acker**  
+Email: maarten.vanacker@uantwerpen.be  
+Tel.:  
+Web: http://www.maartenvanacker.com/ // https://www.uantwerpen.be/nl/personeel/maarten-vanacker/  
+_Publicaties: Zaaien op Beton / Spoorboek / ..._  
 
 
 ####Architecten, ontwerpers, planners, organisaties... (privésector)
@@ -27,18 +39,6 @@ Email: info@blauwdrukstedenbouw.be
 Tel.: 03 344 93 20  
 Web: http://www.blauwdrukstedenbouw.be/  
 _"Afhankelijk van de opdracht, werken we verder graag samen met andere architectenbureaus, stedenbouwkundige ontwerpbureaus, landschapsarchitecten, mobiliteitsdeskundigen, communicatiedeskundigen, ingenieurs, … "_  
-
-* **Joeri De Bruyn — Public Space**  
-Email: joeridebruyn@publicspace.be  
-Tel.: 0486 24 14 02  
-Web: http://www.publicspace.be/  
-_Public Space is een uitgeverij en productiehuis voor publicaties, tentoonstellingen en interdisciplinair onderzoek over stad, landschap en maatschappij. Publicaties: Zaaien op Beton / Spoorboek / Stadsvernieuwing in Vlaanderen / ..._  
-
-* **Maarten Van Acker**  
-Email: maarten.vanacker@uantwerpen.be  
-Tel.:  
-Web: http://www.maartenvanacker.com/ // https://www.uantwerpen.be/nl/personeel/maarten-vanacker/  
-_Publicaties: Zaaien op Beton / Spoorboek / ..._  
 
 * **An Rekkers — Vlaamse vereniging voor ruimte & planning**  
 Email: secretariaat@vrp.be  
