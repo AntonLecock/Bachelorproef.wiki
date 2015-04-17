@@ -96,3 +96,12 @@ _Schrijver op de blog "Eindeloze omwentelingen" en journalist bij Belga. Puffend
 Email: paul.kevers@pandora.be  
 Web: http://users.telenet.be/pk/  
 _Paul weet nagenoeg alles over de Belgische spoorwegen!_
+
+
+*** 
+
+####Anderen  
+
+* **Bianca Cuyt**  
+Tel: 016/26.18.03
+_Bianca of Blanca is de contactpersoon ivm de parochiezaal aan Don Bosco (Ortholanenstraat)._  
