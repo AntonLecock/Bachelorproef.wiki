@@ -103,5 +103,5 @@ _Paul weet nagenoeg alles over de Belgische spoorwegen!_
 ####Anderen  
 
 * **Bianca Cuyt**  
-Tel: 016/26.18.03
+Tel: 016/26.18.03  
 _Bianca of Blanca is de contactpersoon ivm de parochiezaal aan Don Bosco (Ortholanenstraat)._  
