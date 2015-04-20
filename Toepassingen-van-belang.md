@@ -1,9 +1,7 @@
-#Toepassingen van belang
-
-
-***
-
-
+#Toepassingen van belang  
+  
+  
+  
 * **Isotype (International System of TYpographic Picture Education)**  
 Otto Neurath — Gerd Arntz  
 "The first rule of Isotype is that greater quantities are not represented by an enlarged pictogram but by a greater number of the same-sized pictogram."  
