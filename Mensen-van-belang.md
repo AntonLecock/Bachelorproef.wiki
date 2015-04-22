@@ -61,7 +61,14 @@ http://www.cvs-congres.nl/cvspdfdocs/cvs11_055.pdf_
 ***
 
 ####Schepenen, overheden, ... (overheid)
-
+  
+* **Mohamed Ridouani**  
+Schepen  
+Zijn bevoegdheden zijn: personeelszaken, onderwijs, economie, leefmilieu en vastgoed.
+Tel.: 016 27 22 09  
+E-mail: info@ridouani.be
+Web: [http://www.ridouani.be/](http://www.ridouani.be/)  
+    
 * **Carl Devlies**  
 Schepen van Ruimtelijke Ordening Leuven  
 Tel.: 016 27 22 14  
