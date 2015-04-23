@@ -68,6 +68,10 @@ Zijn bevoegdheden zijn: personeelszaken, onderwijs, economie, leefmilieu en vast
 Tel.: 016 27 22 09  
 E-mail: info@ridouani.be
 Web: [http://www.ridouani.be/](http://www.ridouani.be/)  
+
+* **Tim Asperges**  
+Adviseur Mobiliteit van Stad Leuven  
+E-mail: tim.asperges@leuven.be
     
 * **Carl Devlies**  
 Schepen van Ruimtelijke Ordening Leuven  
@@ -92,6 +96,9 @@ www.leuven.be/vaartkom
 http://www.buurtcomiteskessello.be/  
 E-mail: info@buurtcomiteskessello.be  
 _Het Overleg Buurtcomités Kessel-Lo (OBK) is een platform van bewonersgroepen en individuen die de mobiliteit en de bewonersinspraak willen verbeteren in deze deelgemeente van Leuven._  
+
+* **Toon Van den Brempt**  
+tvdbrempt@gmail.com
 
 * **Luc Vanheerentals**  
 http://edflex.blogspot.be/  
