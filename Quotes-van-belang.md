@@ -41,4 +41,4 @@ Bruyn, J., & Van Acker, M. (Eds.). (2013). _Spoorboek: Vernieuwing van stationso
 
 #### Burgers geven geen mandaten aan leiders, ze vullen dat mandaat zelf in. Ze laten politiek niet aan politici, maar doen zelf rechtstreeks aan politiek, door zich te manifesteren in het publieke domein. Burgers zijn niet langer tevreden met inspraak in een voorafbepaalde en selectieve agenda, ze bepalen die agenda zelf.  
 
-De Rynck, F. (2015, April 29). Burgers kennen niets van bruggen en tunnels, toch?_De Morgen_. Geraadpleegd op 29 April 2015, van http://www.demorgen.be/opinie/burgers-kennen-niets-van-bruggen-en-tunnels-toch-a2302676/.
+De Rynck, F. (2015, April 29). Burgers kennen niets van bruggen en tunnels, toch? _De Morgen_. Geraadpleegd op 29 April 2015, van http://www.demorgen.be/opinie/burgers-kennen-niets-van-bruggen-en-tunnels-toch-a2302676/.
