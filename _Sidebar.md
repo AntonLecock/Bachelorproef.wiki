@@ -2,6 +2,7 @@
 * **Ontwerp**
   * [Visueel](https://github.com/AntonLecock/Bachelorproef/wiki/Visueel)
   * [Features](https://github.com/AntonLecock/Bachelorproef/wiki/Features)
+  * [Andere Ideeën](https://github.com/AntonLecock/Bachelorproef/wiki/Andere-Ideeen)
 * **Van belang**
   * [Bronnen](https://github.com/AntonLecock/Bachelorproef/wiki/Bronnen)
   * [Publicaties](https://github.com/AntonLecock/Bachelorproef/wiki/Publicaties-van-belang)
