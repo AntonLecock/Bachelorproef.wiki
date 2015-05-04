@@ -1,10 +1,10 @@
 ## Structuur
 
 ##### Componenten
-* [*] Post
-* [*] Categorie
-* [ ] Homepagina
-* [ ] Profiel
+* Post
+* Categorie
+* Homepagina
+* Profiel
 
 
 ***
