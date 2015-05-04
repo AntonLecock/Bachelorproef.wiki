@@ -20,10 +20,47 @@
 * kaart 
   * in combinatie met aanduidingen of Isotype/eigen beeldtaal
 
-##### **In** een post
+##### IN een post
 * highlights
   * gefluoriceerde stukken waar commentaar op gegeven wordt **of** gewoon highlights als iets wat belangrijk wordt geacht door een andere gebruiker
   * aanduidingen **door de stad** gebeuren in een andere kleur (zelfde kleur over heel het platform)
 * pulse
   * combinatie van **highlights, voortzettingen en aanduidingen van de stad**
 
+### Categorieën
+
+##### Welke? 
+
+* universiteit
+* wonen
+* open ruimte
+* groeien
+* mobiliteit
+(aanvullen die handel!)
+
+##### Stijl
+
+* alleen stad heeft een accent-kleur
+* categorieën worden in het klein vermeld 
+  * bijvoorbeeld klein grijs vakje met witte tekst
+  * icoon dat categorie voorstelt
+
+### Homepagina
+
+##### Wat NIET
+
+* **geen** spinnenweb
+* **geen** tagcloud
+* **geen** droge voorstelling van ideeën
+
+##### Wat WEL
+
+* een **write-knop**
+* een **zoek-knop**
+
+##### Stijl
+
+* gridsysteem
+  * ordent ideeën volgens pulse
+  * hogere pulse = groter in het grid
+  * is visueel > *belangrijke* ideeën springen direct in het oog
