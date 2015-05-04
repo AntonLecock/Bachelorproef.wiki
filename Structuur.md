@@ -1,6 +1,6 @@
 ## Structuur
 
-#### Post  
+### Post  
 
 ##### Uit wat bestaat een post?  
 * titel
