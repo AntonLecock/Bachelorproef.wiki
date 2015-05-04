@@ -1,8 +1,8 @@
 ## Structuur
 
 ##### Componenten
-* [ ] Post
-* [ ] Categorie
+* [*] Post
+* [*] Categorie
 * [ ] Homepagina
 * [ ] Profiel
 
