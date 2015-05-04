@@ -1,5 +1,6 @@
 * [Home](https://github.com/AntonLecock/Bachelorproef/wiki)
 * **Ontwerp**
+  * [Structuur](https://github.com/AntonLecock/Bachelorproef/wiki/Structuur)
   * [Visueel](https://github.com/AntonLecock/Bachelorproef/wiki/Visueel)
   * [Features](https://github.com/AntonLecock/Bachelorproef/wiki/Features)
   * [Andere Ideeën](https://github.com/AntonLecock/Bachelorproef/wiki/Andere-idee%C3%ABn)
