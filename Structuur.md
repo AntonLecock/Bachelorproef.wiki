@@ -1,5 +1,14 @@
 ## Structuur
 
+##### Componenten
+*[ ] Post
+*[ ] Categorie
+*[ ] Homepagina
+*[ ] Profiel
+
+
+***
+
 ### Post  
 
 ##### Uit wat bestaat een post?  
