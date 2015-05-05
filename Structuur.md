@@ -28,7 +28,7 @@
 * tekst
   * ergens een implementatie van **Isotype** of eigen beeldstijl (zoals een emoji-keyboard)
   * h1, h2, h3, bold, italic (basic tekstedit)
-  * max. 400 woorden
+  * max. 600 woorden
 * foto's
 * kaart 
   * in combinatie met aanduidingen of Isotype/eigen beeldtaal
