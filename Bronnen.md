@@ -80,3 +80,7 @@ Luc Vanheerentals is een puffende en kuchende fietser pendelend tussen Leuven en
 http://edflex.blogspot.be/
 
 ***
+
+#### Structuurplan - Ruimtelijke Ordening Vlaanderen  
+"Een gemeentelijk ruimtelijk structuurplan is meer dan een voorwaarde voor ontvoogding. Het vormt de basis voor een belangrijk proces dat het gemeentebestuur voert om een bewuste en samenhangende visie op haar grondgebied uit te werken, teneinde een doordacht en kwalitatief ruimtelijk beleid te kunnen voeren."  
+http://www.ruimtelijkeordening.be/NL/Beleid/Planning/Plannen/Structuurplan/gemeentelijkeruimtelijkestructuurplannen
