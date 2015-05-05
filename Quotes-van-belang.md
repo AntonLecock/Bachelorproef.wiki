@@ -41,4 +41,12 @@ Bruyn, J., & Van Acker, M. (Eds.). (2013). _Spoorboek: Vernieuwing van stationso
 
 #### Burgers geven geen mandaten aan leiders, ze vullen dat mandaat zelf in. Ze laten politiek niet aan politici, maar doen zelf rechtstreeks aan politiek, door zich te manifesteren in het publieke domein. Burgers zijn niet langer tevreden met inspraak in een voorafbepaalde en selectieve agenda, ze bepalen die agenda zelf.  
 
-De Rynck, F. (2015, April 29). Burgers kennen niets van bruggen en tunnels, toch? _De Morgen_. Geraadpleegd op 29 April 2015, van http://www.demorgen.be/opinie/burgers-kennen-niets-van-bruggen-en-tunnels-toch-a2302676/.
+De Rynck, F. (29 april 2015). Burgers kennen niets van bruggen en tunnels, toch? _De Morgen_. Geraadpleegd op 29 april 2015, van http://www.demorgen.be/opinie/burgers-kennen-niets-van-bruggen-en-tunnels-toch-a2302676/.
+
+
+***
+
+
+####Een op de vier burgers die zich tot de ombudsvrouw wenden, heeft een klacht over mobiliteit, meteen de grootste groep klachten. "Uit die klachten blijkt, veel meer dan vorige jaren, dat er een zeer groot draagvlak is voor verandering", zegt de Gentse ombudsvrouw. "Zelden een onderwerp gehad dat zo'n groot draagvlak had bij burgers."  
+
+Gentenaars klagen vooral over "gulzige overheid" en mobiliteit. (5 mei 2015). De Morgen. Geraadpleegd op 5 mei 2015, van http://www.demorgen.be/binnenland/gentenaars-klagen-vooral-over-gulzige-overheid-en-mobiliteit-a2309717/
