@@ -21,6 +21,10 @@
   * "Deze post heeft [aantal] voortzettingen door **Jan**, **Piet** en **Paul**"
 
 ##### Editor
+* titel 
+  * minimum X aantal woorden, maximum X
+* categorie (keuze)
+  * "Kies aub een categorie."
 * tekst
   * ergens een implementatie van **Isotype** of eigen beeldstijl (zoals een emoji-keyboard)
   * h1, h2, h3, bold, italic (basic tekstedit)
