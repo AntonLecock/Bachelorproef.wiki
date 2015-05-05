@@ -32,6 +32,8 @@
 * foto's
 * kaart 
   * in combinatie met aanduidingen of Isotype/eigen beeldtaal
+* split-screen
+  * bij het plukken en planten van de ideeën van anderen
 
 ##### IN een post
 * highlights
