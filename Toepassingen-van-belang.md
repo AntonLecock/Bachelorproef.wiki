@@ -8,3 +8,7 @@ Otto Neurath — Gerd Arntz
 [Isotype Wikipedia](http://en.wikipedia.org/wiki/Isotype_%28picture_language%29)  
 [Isotype Revisited](http://isotyperevisited.org/)  
 [Gerd Arntz (Isotype Archive)](http://www.gerdarntz.org/isotype)
+
+* **The making of Medium**
+Teehan+Lax  
+[The making of Medium](http://teehanlax.com/story/medium/)
