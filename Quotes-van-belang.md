@@ -50,3 +50,13 @@ De Rynck, F. (29 april 2015). Burgers kennen niets van bruggen en tunnels, toch?
 ####Een op de vier burgers die zich tot de ombudsvrouw wenden, heeft een klacht over mobiliteit, meteen de grootste groep klachten. "Uit die klachten blijkt, veel meer dan vorige jaren, dat er een zeer groot draagvlak is voor verandering", zegt de Gentse ombudsvrouw. "Zelden een onderwerp gehad dat zo'n groot draagvlak had bij burgers."  
 
 Gentenaars klagen vooral over "gulzige overheid" en mobiliteit. (5 mei 2015). De Morgen. Geraadpleegd op 5 mei 2015, van http://www.demorgen.be/binnenland/gentenaars-klagen-vooral-over-gulzige-overheid-en-mobiliteit-a2309717/
+
+
+***
+
+
+####'Ik herinner me nog dat op mijn eigen voorstelling in 2012 één lokale krant aanwezig was', zegt Vermeulen. 'Toen we vorig jaar met Ringland een colloquium hielden, stonden we ineens in alle kranten. Ik ken niets van Facebook en zo, maar die sociale media zijn een enorme megafoon.'  
+
+Antwerpen in de ban van de (overkapte) Ring. (12 mei 2015). De Volkskrant. Geraadpleegd op 12 mei 2015, van http://www.volkskrant.nl/buitenland/antwerpen-in-de-ban-van-de-overkapte-ring~a4016292/  
+
+http://www.volkskrant.nl/buitenland/antwerpen-in-de-ban-van-de-overkapte-ring~a4016292/?akamaiType=HYPERD&__gda__=st=1431457808~exp=1431457818~acl=%2fbuitenland%2fantwerpen-in-de-ban-van-de-overkapte-ring~a4016292%2f%3fakamaiType%3dHYPERD%26__gda__%3d%2a~hmac=950449085aec34027ce6ac0aabdae41040ac96b405886007ef6f38c9f7f6bd6f  
