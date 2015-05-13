@@ -12,10 +12,17 @@
 ### Post  
 
 ##### Uit wat bestaat een post?  
-* titel
-* auteur
-* categorie
-* datum
+* Bij elk idee:
+ 1. titel
+ 2. auteur (en stadsaanduiding)
+ 3. datum
+ 3. categorie
+* Bijkomend:
+ 4. foto
+ 4. pulse
+ 5. word count (leestijd)
+ 5. voortzettingen (aantal/voortgezet uit)
+ 6. aantal foto's
 * voortzettingen
   * "Deze post is een voortzetting op [titel post] door [naam auteur]"
   * "Deze post heeft [aantal] voortzettingen door **Jan**, **Piet** en **Paul**"
