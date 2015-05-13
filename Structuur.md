@@ -19,24 +19,25 @@
 * Tekst
 * Pulse
 * Voortzettingen
+  * "Deze post is een voortzetting op [titel post] door [naam auteur]"
+  * "Deze post heeft [aantal] voortzettingen door **Jan**, **Piet** en **Paul**"
 * Word count (of leestijd)
 * Foto's
 
 Wat zetten we waar bij? 
 * Bij elk idee (previews, links, hovers, home, ...):
- 1 titel
- 2 auteur (en stadsaanduiding)
- 3 datum
- 3 categorie
+ * 1 titel
+ * 2 auteur (en stadsaanduiding)
+ * 3 datum
+ * 3 categorie
 * Bijkomend (niet altijd bij previews of op home):
- 4 foto
- 4 pulse
- 5 word count (leestijd)
- 5 voortzettingen (aantal/voortgezet uit)
- 6 aantal foto's
-* voortzettingen
-  * "Deze post is een voortzetting op [titel post] door [naam auteur]"
-  * "Deze post heeft [aantal] voortzettingen door **Jan**, **Piet** en **Paul**"
+ * 4 foto
+ * 4 pulse
+ * 5 word count (leestijd)
+ * 5 voortzettingen (aantal/voortgezet uit)
+ * 6 aantal foto's
+
+
 
 ##### Editor
 * titel 
