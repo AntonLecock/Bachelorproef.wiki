@@ -78,4 +78,10 @@
 * gridsysteem
   * ordent ideeën volgens pulse
   * hogere pulse = groter in het grid
-  * is visueel > *belangrijke* ideeën springen direct in het oog
+  * is visueel > *belangrijke* ideeën springen direct in het oog  
+
+### Profiel  
+
+##### Hoe diep gaan we hierin?  
+
+* Hover 
