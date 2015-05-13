@@ -82,7 +82,18 @@
 
 ### Profiel  
 
-##### Hoe diep gaan we hierin?  
+##### Hoe diep gaan we hierin? Wat wordt getoond? 
 
+* Echte voor- en achternaam (wordt volledig weergeven)
+* Aantal posts
+  * Meest recente posts (3?): foto/titel 
+
+##### Optioneel
+
+* Functiebeschrijving / job
+* E-mail (wel noodzakelijk)
+* Persoonlijke foto (geen hond, tractor, ...)
+
+##### Stijl  
 * Hover 
 <img src="https://github.com/AntonLecock/Bachelorproef/blob/master/Bronnenmateriaal/visuele%20referenties/Schermafbeelding%202015-04-30%20om%2011.33.28.png">  
