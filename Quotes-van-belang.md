@@ -37,13 +37,13 @@ Bruyn, J., & Van Acker, M. (Eds.). (2013). _Spoorboek: Vernieuwing van stationso
 ***
   
 
-#### "Een ander soort politieke democratie wringt zich daartussen en ontwikkelt zich van onderen uit, altijd eerst op lokale schaal, maar wel met de blik op de wereld. Burgers die zelf kennis hebben, overal aan kennis geraken en snel kennis delen, geven hun stem niet meer weg: ze verheffen die stem zelf. 
+#### Een ander soort politieke democratie wringt zich daartussen en ontwikkelt zich van onderen uit, altijd eerst op lokale schaal, maar wel met de blik op de wereld. Burgers die zelf kennis hebben, overal aan kennis geraken en snel kennis delen, geven hun stem niet meer weg: ze verheffen die stem zelf. 
 
-#### Burgers geven geen mandaten aan leiders, ze vullen dat mandaat zelf in. Ze laten politiek niet aan politici, maar doen zelf rechtstreeks aan politiek, door zich te manifesteren in het publieke domein. Burgers zijn niet langer tevreden met inspraak in een voorafbepaalde en selectieve agenda, ze bepalen die agenda zelf."  
+#### Burgers geven geen mandaten aan leiders, ze vullen dat mandaat zelf in. Ze laten politiek niet aan politici, maar doen zelf rechtstreeks aan politiek, door zich te manifesteren in het publieke domein. Burgers zijn niet langer tevreden met inspraak in een voorafbepaalde en selectieve agenda, ze bepalen die agenda zelf.  
 
---  
+#### [...]  
 
-#### "Burgers kennen niets van bruggen en tunnels, toch? Burgerinitiatieven ontstaan net omdat die bestuurlijke wereld niet in staat blijkt om complexe problemen aan te pakken en interessante perspectieven te ondersteunen."  
+#### Burgers kennen niets van bruggen en tunnels, toch? Burgerinitiatieven ontstaan net omdat die bestuurlijke wereld niet in staat blijkt om complexe problemen aan te pakken en interessante perspectieven te ondersteunen.  
 
 De Rynck, F. (29 april 2015). Burgers kennen niets van bruggen en tunnels, toch? _De Morgen_. Geraadpleegd op 29 april 2015, van http://www.demorgen.be/opinie/burgers-kennen-niets-van-bruggen-en-tunnels-toch-a2302676/.
 
