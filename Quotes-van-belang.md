@@ -61,6 +61,6 @@ Gentenaars klagen vooral over "gulzige overheid" en mobiliteit. (5 mei 2015). De
 
 ####'Ik herinner me nog dat op mijn eigen voorstelling in 2012 één lokale krant aanwezig was', zegt Vermeulen. 'Toen we vorig jaar met Ringland een colloquium hielden, stonden we ineens in alle kranten. Ik ken niets van Facebook en zo, maar die sociale media zijn een enorme megafoon.'  
 
-Antwerpen in de ban van de (overkapte) Ring. (12 mei 2015). De Volkskrant. Geraadpleegd op 12 mei 2015, van http://www.volkskrant.nl/buitenland/antwerpen-in-de-ban-van-de-overkapte-ring~a4016292/  
+Vervaeke, L. (12 mei 2015). Antwerpen in de ban van de (overkapte) Ring. De Volkskrant. Geraadpleegd op 12 mei 2015, van http://www.volkskrant.nl/buitenland/antwerpen-in-de-ban-van-de-overkapte-ring~a4016292/  
 
 http://www.volkskrant.nl/buitenland/antwerpen-in-de-ban-van-de-overkapte-ring~a4016292/?akamaiType=HYPERD&__gda__=st=1431457808~exp=1431457818~acl=%2fbuitenland%2fantwerpen-in-de-ban-van-de-overkapte-ring~a4016292%2f%3fakamaiType%3dHYPERD%26__gda__%3d%2a~hmac=950449085aec34027ce6ac0aabdae41040ac96b405886007ef6f38c9f7f6bd6f  
